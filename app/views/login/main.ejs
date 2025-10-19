@@ -1,14 +1,24 @@
 <main>
     <%- include('../layout/msg'); -%>
-    <h1>login</h1>
-    <form action="/login/enter" method="post">
-        <label for="user">Usuario</label>
-        <input id="user" type="email" name="email">
-        <label for="pass">Senha</label>
-        <input id="pass" type="password" name="pass">
-        <input type="submit" value="Entrar">
-    </form>
+        <img class="logo" src="/img/logo-aventura-pet.png" alt="logo aventura pet">
+        <br>
+        <p>Ao tocar em "Continuar", você concorda com nossos termos. Saiba como processamos seus dados em nossa
+            <u>Política de Privacidade</u> e <u>Política de Cookies</u>.
+        </p>
+        <br>
+        <form id="form" action="/login/enter" method="post">
+            <div class="input-container">
+                <i class="fas fa-envelope"></i>
+                <input type="email" name="email" class="email" placeholder="Continuar com Email">
+            </div>
+            <div class="input-container">
+                <input type="password" name="pass" class="password" placeholder="Continuar com Senha">
+            </div>
+            <br>
+            <button type="submit" class="continue-button">Entrar</button>
+        </form>
+        <h2><a style="text-decoration: none; color: #00376b;" href="/new-account">Criar conta</a></h2>
+        <h2><a style="text-decoration: none; color: #00376b;" href="/recover-account">Problemas para
+                entrar?</a></h2>
 
-    <a href="/new-account">Nova conta</a>
-    <a href="/recover-account">Recuperar conta</a>
 </main>
