@@ -1,5 +1,109 @@
 <main>
-    <h1>home aventrua pet</h1>
-    <a href="/login">entrar</a>
-    <a href="/aventura-pet">aventura</a>
+    <!-- Seção Home -->
+    <section id="home">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1>Encontre seu novo melhor amigo!</h1>
+                <p>Adote um animal e transforme a vida dele. Cada adoção é um gesto de amor e esperança!</p>
+                <a href="#pets" class="cta-btn">Ver Pets para Adoção</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="section-padding">
+        <div class="container">
+            <h2>Sobre a Adoção</h2>
+            <p>A adoção de pets é uma prática cada vez mais importante, pois além de salvar vidas, traz imensa
+                alegria tanto para o animal quanto para os adotantes. Os animais resgatados geralmente vêm de
+                situações difíceis, mas com amor e cuidado, eles podem ser os melhores companheiros.</p>
+        </div>
+    </section>
+
+    <!-- Seção Pets para Adoção -->
+    <section id="pets" class="section-padding">
+        <div class="container">
+            <h2>Pets para Adoção</h2>
+            <div class="pet-cards">
+                <!-- Pet 1 -->
+                <div class="pet-card">
+                    <img src="/img/Zeus-cachorro_10.jpeg" alt="Rex">
+                    <div class="pet-info">
+                        <h3>Rex</h3>
+                        <p>Cão amigável, adora crianças e brincadeiras. Muito carinhoso!</p>
+                        <button class="adotar-btn">Adotar</button>
+                    </div>
+                </div>
+
+                <!-- Pet 2 -->
+                <div class="pet-card">
+                    <img src="/img/e7a3bdaa-b32d-4883-909f-f8abbf77d554.jpg" alt="Luna">
+                    <div class="pet-info">
+                        <h3>Luna</h3>
+                        <p>Gata carinhosa, ideal para um lar tranquilo e cheio de amor.</p>
+                        <button class="adotar-btn">Adotar</button>
+                    </div>
+                </div>
+
+                <!-- Pet 3 -->
+                <div class="pet-card">
+                    <img src="/img/adocao-de-cachorro-filhote-1200x795.webp" alt="Mel">
+                    <div class="pet-info">
+                        <h3>Mel</h3>
+                        <p>Cachorrinha pequena e muito ativa. Ama correr e fazer novos amigos!</p>
+                        <button class="adotar-btn">Adotar</button>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <br>
+                <br>
+                <br>
+                <a class="ver-maisbtn" href="pets.html">
+                    <h1>Ver mais</h1>
+                </a>
+            </div>
+        </div>
+    </section>
+    <br>
+    <br>
+    <section class="carrossel-compras">
+        <h1 class="ofertas">Ofertas da Semana</h1>
+        <br>
+        <div class="carousel">
+            <div class="carousel-item">
+                <img src="/img/OIP.webp" alt="Produto 1">
+                <p class="nome-produto">Ração Premier - Gatos</p>
+                <span class="preco">R$279,90</span>
+                <button>Comprar</button>
+            </div>
+            <div class="carousel-item">
+                <img src="/img/OIP (1).webp" alt="Produto 2">
+                <p class="nome-produto">Casa de madeira para pet</p>
+                <span class="preco">R$ 149,90</span>
+                <button>Comprar</button>
+            </div>
+            <div class="carousel-item">
+                <img src="/img/pote de ração.webp" alt="Produto 3">
+                <p class="nome-produto">Pote de ração e água</p>
+                <span class="preco">R$ 99,90</span>
+                <button>Comprar</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section-padding">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <p>Tem alguma dúvida, sugestão ou quer mais informações sobre a adoção de pets? Fale conosco, estamos
+                aqui para ajudar!</p>
+            <form id="contatoForm">
+                <input type="text" placeholder="Seu Nome" required>
+                <input type="email" placeholder="Seu E-mail" required>
+                <textarea placeholder="Sua Mensagem" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+            <p>&copy; 2025 Adoção de Pets | Todos os direitos reservados.</p>
+        </div>
+    </section>
 </main>
